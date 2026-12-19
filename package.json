@@ -1,0 +1,12 @@
+{
+  "name": "sky-glass-aluminum-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive business website for Sky Glass and Aluminum Service",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
